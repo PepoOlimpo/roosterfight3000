@@ -1,0 +1,17 @@
+
+
+Tema escolhido:
+O tema escolhido foi “Rooster – Cadastro de Espécies de Galos”.
+
+O que o sistema faz:
+O sistema é um pequeno programa em Python que permite cadastrar e gerenciar informações sobre espécies de galos. Nele é possível adicionar novas espécies, visualizar as que já estão cadastradas, buscar uma espécie pelo ID, atualizar informações e também excluir registros. Os dados ficam salvos em um arquivo JSON, então não se perdem quando o programa é fechado.
+
+Como o CRUD foi aplicado:
+O CRUD foi aplicado da seguinte forma:
+
+Create (Criar):permite adicionar uma nova espécie de galo no sistema.
+Read (Ler):permite listar todas as espécies ou buscar uma específica pelo ID.
+Update (Atualizar):possibilita modificar informações de uma espécie já cadastrada.
+Delete (Deletar):remove uma espécie do cadastro.
+
+O sistema utiliza listas para armazenar os registros, dicionários para representar cada espécie de galo e um arquivo JSON para salvar os dados de forma permanente. Tudo é feito por meio de um menu no terminal, onde o usuário escolhe as opções digitando números.
